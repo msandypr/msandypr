@@ -1,20 +1,13 @@
 <p align="center">
-  <img src="https://i.ibb.co.com/3yYWQw5T/MSANDYPR-BANNER-1.png" height="127px"/>
-</p>
-
-### <p align="center">Muhammad Sandy Putra Riyadi</p>
-
-<p align="center">
-  <samp><b>Software Engineer</b> — Jakarta, Indonesia</samp>
-  <br>
-  <samp>Developer at <a href="https://beacukai.go.id" target="_blank">Directorate General of Customs and Excise</a></samp>
+  <img src="https://i.ibb.co.com/d4JTSdZm/Gemini-Generated-Image-wp2pbmwp2pbmwp2p-1.jpg"/>
 </p>
 
 <div align="center">
 
-[![Email](https://shieldcn.dev/badge/Email-EA4335.svg?logo=gmail&logoColor=fff&variant=branded)](mailto:msandypr.dev@gmail.com)
-[![Discord](https://shieldcn.dev/badge/Discord-5865F2.svg?logo=discord&logoColor=fff&variant=branded)](https://discordapp.com/users/884592049314222141/)
-[![LinkedIn](https://shieldcn.dev/badge/LinkedIn-0A66C2.svg?logo=linkedin&logoColor=fff&variant=branded)](https://linkedin.com/in/msandypr)
-[![Website](https://shieldcn.dev/badge/Website-1F4D1C.svg?logo=google-terminal&logoColor=fff&variant=branded)](https://msandypr.dev)
+  [![Discord](https://shieldcn.dev/badge/Discord-5865F2.svg?font=fira-code&logo=discord)](https://discordapp.com/users/884592049314222141/)
+  [![LinkedIn](https://shieldcn.dev/badge/LinkedIn-0A66C2.svg?font=fira-code&logo=ri%3AFaLinkedin)](https://linkedin.com/in/msandypr)
+  [![Website](https://shieldcn.dev/badge/Website-1F4D1C.svg?font=fira-code&logo=lu%3AGlobe)](https://msandypr.pages.dev)
+
+  ![msandypr's Streak](https://github-readme-streak-stats.herokuapp.com/?user=msandypr&theme=darcula&hide_border=true)
 
 </div>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.ibb.co.com/DDbrmqZy/Gemini-Generated-Image-c2j3dec2j3dec2j3-1.jpg"/>
+  <img src="https://i.ibb.co.com/nNH9JdtR/msandypr-github-banner.jpg"/>
 </p>
 
 <div align="center">
